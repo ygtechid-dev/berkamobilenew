@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Default configuration - HTTPS only -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system"/>
+        </trust-anchors>
+    </base-config>
+    
+    <!-- Development override -->
+    
+    
+    <!-- Allow HTTP untuk IP API tertentu -->
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- Development localhost -->
+      
+        
+        <!-- IP API yang diizinkan -->
+        <domain includeSubdomains="false">103.127.139.50</domain>
+        <domain includeSubdomains="false">103.196.155.202</domain>
+    </domain-config>
+    
+    <!-- Konfigurasi untuk domain API lainnya -->
+ 
+</network-security-config>
